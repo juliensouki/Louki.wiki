@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/juliensouki/Louki/master/assets/images/all-musics.png" alt="louki logo" width="150" height="150">
+<p align="center">
+   <img src="https://raw.githubusercontent.com/juliensouki/Louki/master/assets/images/all-musics.png" alt="louki logo" width="150" height="150">
+</p>
 
 # Louki
 
