@@ -2,15 +2,13 @@
    <img src="https://raw.githubusercontent.com/juliensouki/Louki/master/assets/images/all-musics.png" alt="louki logo" width="150" height="150">
 </p>
 
-**Louki**
-
+# Louki
 - <a href=''>Overview</a>
 - <a href=''>Technology used</a>
 - <a href=''>Local setup</a>
 - <a href=''>Folders layout</a>
 
-**Features**
-
+### Features
 - <a href=''>Music player</a>
 - <a href=''>Music</a>
 - <a href=''>Playlist</a>
