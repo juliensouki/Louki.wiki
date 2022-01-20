@@ -4,7 +4,7 @@
 
 # Louki
 - <a href=''>Overview</a>
-- <a href=''>Technology used</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Technology-used'>Technology used</a>
 - <a href=''>Local setup</a>
 - <a href=''>Folders layout</a>
 
