@@ -1,1 +1,1 @@
-Welcome to the Louki wiki!
+Louki is an open-source music player I wrote when I was a student. My goal was to provide a basic tool that supports the core features of a music player/manager so that it can be reused by other people to create more advanced projects.
