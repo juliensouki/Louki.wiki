@@ -3,14 +3,14 @@
 </p>
 
 # Louki
-- <a href=''>Overview</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Overview'>Overview</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Technology-used'>Technology used</a>
-- <a href=''>Local setup</a>
-- <a href=''>Folders layout</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Local-setup'>Local setup</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Folders-layout'>Folders layout</a>
 
 ### Features
-- <a href=''>Music player</a>
-- <a href=''>Music</a>
-- <a href=''>Playlist</a>
-- <a href=''>Settings</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Music-player'>Music player</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Music'>Music</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Playlist'>Playlist</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Settings'>Settings</a>
 
