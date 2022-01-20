@@ -3,7 +3,7 @@
 </p>
 
 # Louki
-- <a href='https://github.com/juliensouki/Louki/wiki/Overview'>Overview</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Home'>Overview</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Technology-used'>Technology used</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Local-setup'>Local setup</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Folders-layout'>Folders layout</a>
