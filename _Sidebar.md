@@ -13,4 +13,5 @@
 - <a href='https://github.com/juliensouki/Louki/wiki/Music'>Music</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Playlist'>Playlist</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Settings'>Settings</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Setup-modal'>Setup modal</a>
 
