@@ -1,6 +1,6 @@
 ## Play/Pause button
 
-When no music is played, you will see the play button. When a music is being played, you will see the pause button. Clicking on it will change the button and the state of the music. 
+When no music is played, you will see the play button. When a music is being played, you will see the pause button. Clicking on it will change the button and play/pause the music accordingly. 
 
 - `@action pauseOrPlay()`
 - `@computed playing`
