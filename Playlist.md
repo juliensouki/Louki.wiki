@@ -1,5 +1,5 @@
 ## Create playlist
-When creating a playlist, you must provide a name and a description. You can also optionally add a picture, using a local image, a URL or a pixabay image (see <a href='https://github.com/juliensouki/Louki/wiki/Local-setup'>this guide</a>). It will call `/api/v1/create-playlist` endpoint.
+When creating a playlist, you must provide a name and a description. You can also optionally add a picture, using a local image, a URL or a pixabay image (see <a href='https://github.com/juliensouki/Louki/wiki/Local-setup#pixabay'>this guide</a>). It will call `/api/v1/create-playlist` endpoint.
 
 ## Update playlist
 To update a playlist, you need to go inside of the desired playlist, and click on the three dots on the top right corner of your screen, then click "update playlist". A modal will appear, allowing you to update the name or the description of the playlist. This will call `/api/v1/playlist/:playlistId/update-playlist`.
