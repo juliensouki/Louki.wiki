@@ -17,4 +17,4 @@ Click on the "browse" folder and a modal will appear, with all existing folders 
 Louki currently supports two languages, English and French. Since the translation system is already setup, new languages can easily be added.
 
 ## Reset
-This button erases all information stored by Louki, and will redirect you to the <a href=''>setup modal</a>. Note that all data will be lost, and Louki won't be able to get it back.
+This button erases all information stored by Louki, and will redirect you to the <a href='https://github.com/juliensouki/Louki/wiki/Setup-modal'>setup modal</a>. Note that all data will be lost, and Louki won't be able to get it back.
