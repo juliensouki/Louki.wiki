@@ -19,6 +19,7 @@ Here is a list of the main packages used by Louki and their purpose:
 - <a href='https://github.com/expressjs/multer'>multer</a> to upload pictures
 - <a href='https://github.com/Borewit/music-metadata'>music-metadata</a> to load files metadata
 - <a href='https://github.com/dderevjanik/pixabay-api'>pixabay-api</a> to search for pictures on [pixabay](https://www.pixabay.com)
+- <a href='https://github.com/request/request'>request</a> to download an image from a URL
 - <a href='https://github.com/darrylwest/simple-node-logger'>simpleNodeLogger</a> used by the server to log information and errors
 - <a href='https://github.com/socketio/socket.io'>socket.io</a> is by the server to let the client know when new music is loaded
 - <a href='https://github.com/uuidjs/uuid'>uuid</a> to generate random ids in the db
