@@ -1,5 +1,3 @@
-Reset                                              OK
-
 ## Update username and picture
 You can edit your username and your profile picture. The purpose is simply to display them on the top right of your screen and give you a personalized experience.
 
