@@ -2,7 +2,7 @@ Louki is an open-source music player I wrote when I was a student. My goal was t
 
 In this wiki, you will find information to help you setup the project, understand how it's organized and explanations about the existing features.
 
-Here is a list of the supported audio formats:
+Here is a list of the current supported audio formats:
 
 | Audio format  | Description                     |                                                                                                                                               
 | ------------- |---------------------------------|
