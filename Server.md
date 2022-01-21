@@ -8,4 +8,4 @@ Louki uses a mongodb database, and the package mongoose to interact with it. The
 Images can be uploaded in three different ways:
 - Using <a href='https://github.com/expressjs/multer'>mutler</a>, to upload a picture locally
 - Using <a href='https://github.com/request/request'>request</a> to download a picture from a URL
-- Using <a href='https://github.com/dderevjanik/pixabay-api'>pixabay-api</a> to download a picture from <a href=''>pixabay</a>
+- Using <a href='https://github.com/dderevjanik/pixabay-api'>pixabay-api</a> to download a picture from <a href='https://www.pixabay.com'>pixabay</a>
