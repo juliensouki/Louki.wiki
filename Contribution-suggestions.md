@@ -18,7 +18,7 @@ To optimize Louki's playlists, I started to implement <a href='https://github.co
 
 The problem here is that I pass the height to the `FixedSizeList` component this way: `height={ROW_SIZE * playlist.length}` which is... useless. This makes the `FixedSizeList` container the height of the playlist and as a result, this container is not scrollable, depriving us from the benefits of the library. 
 
-I tried to use flex-box `flex-grow: 1` property, to have the playlist take the rest of the space, and then use a `ref` object to get the correct height and pass it to the `FixedSizeList` component, but the result was very shaky when scrolling down, everything seemed fine when scrolling up. I got the same result when I tried to use the `AutoSizer` component from <a href='https://github.com/bvaughn/react-virtualized'>react-virtualized</a>.
+I tried to use flex-box `flex-grow: 1` property, to have the playlist take the rest of the space, and then use a `ref` object to get the correct height and pass it to the `FixedSizeList` component, but the result was very shaky when scrolling down, everything seemed fine when scrolling up. I got the same result when I tried to use the `AutoSizer` component from <a href='https://github.com/bvaughn/react-virtualized'>react-virtualized</a>. You can check it out on <a href="https://github.com/juliensouki/Louki/tree/fix/LOU-2-set-container-height">this branch</a>.
 
 I decided to leave it as it, in case someone ever wants to give a try since it does not seem to be causing any issues this anyway.
 
