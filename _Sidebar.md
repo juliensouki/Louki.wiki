@@ -7,6 +7,7 @@
 - <a href='https://github.com/juliensouki/Louki/wiki/Technology-used'>Technology used</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Local-setup'>Local setup</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Folders-layout'>Folders layout</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Contribution-suggestions'>Contribution suggestions</a>
 
 ### Features
 - <a href='https://github.com/juliensouki/Louki/wiki/Favorites'>Favorites</a>
