@@ -16,6 +16,6 @@ You can add a music to a playlist, by clicking on the three dots next to the des
 In order to remove a music from a playlist, navigate to the playlist, and click on the three dots of the music you want to remove. Then click on "remove from playlist". This will call `/api/v1/playlist/:playlistId/remove-music` endpoint.
 
 ## Search
-> Note: The search algorithm is very basic, and doesn't work well with very short names
+> Note: The search algorithm is very basic, and doesn't work well with very short music titles
 
 Just above your playlist, you will notice a search field. You can type in it, and it will search for music that contains the string you just typed. This will call `/api/v1/search-music` endpoint.
