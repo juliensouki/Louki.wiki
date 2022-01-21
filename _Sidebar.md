@@ -9,9 +9,10 @@
 - <a href='https://github.com/juliensouki/Louki/wiki/Folders-layout'>Folders layout</a>
 
 ### Features
+- <a href='https://github.com/juliensouki/Louki/wiki/Favorites'>Favorites</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Music-player'>Music player</a>
-- <a href='https://github.com/juliensouki/Louki/wiki/Music'>Music</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Playlist'>Playlist</a>
+- <a href='https://github.com/juliensouki/Louki/wiki/Server'>Server</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Settings'>Settings</a>
 - <a href='https://github.com/juliensouki/Louki/wiki/Setup-modal'>Setup modal</a>
 
