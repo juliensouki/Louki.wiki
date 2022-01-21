@@ -20,7 +20,7 @@ The problem here is that I pass the height to the `FixedSizeList` component this
 
 I tried to use flex-box `flex-grow: 1` property, to have the playlist take the rest of the space, and then use a `ref` object to get the correct height and pass it to the `FixedSizeList` component, but the result was very shaky when scrolling down, everything seemed fine when scrolling up. I got the same result when I tried to use the `AutoSizer` component from <a href='https://github.com/bvaughn/react-virtualized'>react-virtualized</a>.
 
-I decided to leave it as it, in case someone ever wants to give a try since it does seem to be causing any issues this way.
+I decided to leave it as it, in case someone ever wants to give a try since it does not seem to be causing any issues this anyway.
 
 ### Web scrap missing metadata
 
